@@ -1,0 +1,4 @@
+site_name: MkLorum
+nav:
+  - Home: readme.md
+  - About: test.md
