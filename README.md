@@ -2,6 +2,8 @@
 
 Super simple extension to render mkdocs as a view inside vs-code.
 
+<img src="./docs/showcase.png" alt="shows the extension in action with mkdocs on right tab of vscode with a documentation inside and some code on left showcasing them working in same vscode instance"></img>
+
 ## To run
 
 TBD
